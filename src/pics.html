@@ -1,0 +1,17 @@
+<dialog id="picdlg" aria-label="Draw a picture"><div class="dh"><b class="dt">How should this be drawn?</b><button id="pcancel">Cancel</button></div>
+ <div class="pg"><div class="pleft"><div class="pcrop" id="pcropbox"><canvas id="pcv" role="img" aria-label="Your picture. Drag the corners to crop."></canvas></div>
+   <div class="lr"><span class="mute">Drag the corners to crop</span><button class="quiet" id="pwhole">Whole picture</button></div>
+   <div id="pprep"></div>
+   <label class="check"><input type="checkbox" id="pflip"><span>Draw the light areas instead</span></label></div>
+  <div class="pright" id="plooks"></div></div>
+ <div class="pfoot"><span class="mute" id="pnote" role="status"></span><button class="main" id="pgo" autofocus>Draw it</button></div></dialog>
+<dialog id="ideadlg" aria-label="Start with an idea"><div class="dh"><b class="dt">Start with an idea</b><button id="iclose">Close</button></div>
+ <div class="ig"><div class="ileft">
+   <label class="f">What should it be?<textarea id="iwhat" rows="3" placeholder="A heron standing in reeds at sunrise"></textarea></label>
+   <div class="f"><span>Make it as</span><div class="kinds" role="group" aria-label="Make it as"><button data-kind="lines"><b>Line art</b><small>Claude draws an SVG, ready to plot</small></button><button data-kind="image"><b>A picture</b><small>From an image generator. You pick the look here</small></button></div></div>
+   <div class="f"><span>Feel, if you want one</span><div class="chips" id="ifeel" role="group" aria-label="Feel"></div></div>
+   <label class="f" id="ipensbox">Pens<select id="ipens"><option value="1">One pen</option><option value="2">Up to 2 pens</option><option value="3">Up to 3 pens</option><option value="4">Up to 4 pens</option></select></label>
+   <label class="f">Time on the plotter<select id="itime"><option value="quick">Quick, under 15 minutes</option><option value="medium">Medium, up to 45 minutes</option><option value="long">Long, over an hour is fine</option></select></label></div>
+  <div class="iright"><div class="lr"><span class="mute">Your prompt. Change anything you like.</span><button class="quiet" id="ireset" hidden>Undo my edits</button></div><textarea id="iprompt" spellcheck="false" aria-label="Prompt"></textarea>
+   <div class="row"><button class="main" id="icopy">Copy the prompt</button><a class="btn" href="https://claude.ai/" target="_blank" rel="noopener">Open Claude</a></div>
+   <div class="ipaste"><p class="mute">When it is done, save the file and drop it on the page, or copy it and press Paste.</p><button id="ipaste">Paste the result</button></div><p class="mute" id="imsg" role="status"></p></div></div></dialog>
