@@ -106,6 +106,7 @@ r("if(j.jobs)await jobsIn(j.jobs);","if(j.jobs)await jobsIn(j.jobs);for(const[k,
 r("lib=migrate({v:s.v,pens:s.pens","let saveLibSoon=false;lib=migrate({v:s.v,pens:s.pens")
 r("libChanged();supplies()}catch{$('supbody')","libChanged();if(saveLibSoon)return location.reload();supplies()}catch{if(!$('supdlg').open)return say('That file is not a backup from this app.','bad');$('supbody')")
 exec(open('v100.py').read())
+exec(open('v110.py').read())
 css="@font-face{font-family:IS;src:url(data:font/woff2;base64,"+base64.b64encode(open('font.woff2','rb').read()).decode()+") format('woff2');font-weight:400 700}\n"+open('base.css').read()+open('app.css').read()
 files=''.join(re.findall(r'<input type="file"[^>]*>',S[:k]));dl=re.findall(r'<dialog.*?</dialog>',S[:k],re.S)
 out=f'''<!doctype html>
@@ -114,7 +115,7 @@ out=f'''<!doctype html>
 <script>try{{const t=localStorage.getItem('axistudio:theme');document.documentElement.dataset.theme=t&&t!=='auto'?t:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'}}catch{{}}</script>
 <style>{css}</style></head>
 <body data-mode="make">
-{open('shell.html').read()}{chr(10).join(dl)}
+{open('shell.html').read()}{chr(10).join(dl)}{open('gang.html').read()}
 {files}
 {ot}{s}'''
 out=out.replace('class="wide"','').replace('</style></head>','''</style>
