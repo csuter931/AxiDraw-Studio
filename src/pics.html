@@ -1,10 +1,16 @@
-<dialog id="picdlg" aria-label="Draw a picture"><div class="dh"><b class="dt">How should this be drawn?</b><button id="pcancel">Cancel</button></div>
- <div class="pg"><div class="pleft"><div class="pcrop" id="pcropbox"><canvas id="pcv" role="img" aria-label="Your picture. Drag the corners to crop."></canvas></div>
-   <div class="lr"><span class="mute">Drag the corners to crop</span><button class="quiet" id="pwhole">Whole picture</button></div>
-   <div id="pprep"></div>
-   <label class="check"><input type="checkbox" id="pflip"><span>Draw the light areas instead</span></label></div>
-  <div class="pright" id="plooks"></div></div>
- <div class="pfoot"><span class="mute" id="pnote" role="status"></span><button class="main" id="pgo" autofocus>Draw it</button></div></dialog>
+<dialog id="picdlg" aria-label="Draw a picture"><div class="dh"><b class="dt">How should this be drawn?</b><span class="row"><button id="pcancel">Cancel</button><button class="main" id="pgo" autofocus>Use this drawing</button></span></div>
+ <div class="pg"><div class="plooks" id="plooks"></div>
+  <div class="pmid"><div class="pstage" id="pdstage"><canvas id="pdbig" role="img" aria-label="The drawing at true line thickness. Scroll to move, pinch to zoom."></canvas><canvas id="pcv" role="img" aria-label="Your picture. Drag the corners to crop." hidden></canvas>
+    <div class="float ptabs" role="group" aria-label="Show"><button id="pdtabd" aria-pressed="true">Drawing</button><button id="pdtabp" aria-pressed="false">Picture and crop</button></div>
+    <div class="float pzoom" id="pdzooms"><button id="pdout" aria-label="Zoom out">−</button><button id="pdzoom" aria-label="Fit the drawing">Fit</button><button id="pdin" aria-label="Zoom in">+</button></div>
+    <div class="float pzoom" id="pdcrops" hidden><span>Drag the corners to crop</span><button id="pwhole">Whole picture</button></div>
+    <div class="pbar" id="pdbar" hidden><i></i></div></div><p class="mute" id="pnote" role="status"></p></div>
+  <div class="pside"><section><h3>Pen</h3><label class="f" id="pdpenbox">Pen<select id="pdpen"></select></label>
+     <div class="g2"><label class="f" id="pdtipbox">Tip width, mm<input type="number" id="pdtip" min=".05" max="5" step=".05"></label><label class="f">Colors<select id="pdcolors"><option value="1">One pen</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></div><p class="mute" id="pdtiphint"></p>
+     <label class="f">Quality<select id="pdq"><option value="1">Fine</option><option value="2">Best, takes longer</option></select></label></section>
+   <section><h3 id="pdname"></h3><p class="mute" id="pdabout"></p><label class="f" id="pdsaybox" hidden>Words<input type="text" id="pdsay" maxlength="400" autocomplete="off"></label><div id="pdset" class="sl"></div>
+     <label class="check"><input type="checkbox" id="pdedge"><span>Ink the outlines on top</span></label><div class="row"><button id="pdagain">Try another version</button><button id="pdreset" hidden>Reset</button></div></section>
+   <section><h3>Picture</h3><div id="pprep" class="sl"></div><label class="check"><input type="checkbox" id="pflip"><span>Draw the light areas instead</span></label></section></div></div></dialog>
 <dialog id="ideadlg" aria-label="Start with an idea"><div class="dh"><b class="dt">Start with an idea</b><button id="iclose">Close</button></div>
  <div class="ig"><div class="ileft">
    <label class="f">What should it be?<textarea id="iwhat" rows="3" placeholder="A heron standing in reeds at sunrise"></textarea></label>

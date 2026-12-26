@@ -108,6 +108,7 @@ r("libChanged();supplies()}catch{$('supbody')","libChanged();if(saveLibSoon)retu
 exec(open('v100.py').read())
 exec(open('v110.py').read())
 exec(open('v120.py').read())
+exec(open('v130.py').read())
 css="@font-face{font-family:IS;src:url(data:font/woff2;base64,"+base64.b64encode(open('font.woff2','rb').read()).decode()+") format('woff2');font-weight:400 700}\n"+open('base.css').read()+open('app.css').read()
 files=''.join(re.findall(r'<input type="file"[^>]*>',S[:k]));dl=re.findall(r'<dialog.*?</dialog>',S[:k],re.S)
 out=f'''<!doctype html>
@@ -118,7 +119,10 @@ out=f'''<!doctype html>
 <body data-mode="make">
 {open('shell.html').read()}{chr(10).join(dl)}{open('gang.html').read()}{open('pics.html').read()}
 {files}
-{ot}{s}'''
+{ot}<script id="engine">
+{open('delaunator.js').read()}
+{open('engine.js').read()}</script>
+{s}'''
 out=out.replace('class="wide"','').replace('</style></head>','''</style>
 <script>if(/^http/.test(location.protocol)){document.head.insertAdjacentHTML('beforeend','<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">');if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}</script></head>''')
 open('../index.html','w').write(out)
