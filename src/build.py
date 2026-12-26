@@ -105,6 +105,7 @@ r("JSON.stringify({supplies:lib,photos:P,jobs:W})","JSON.stringify({supplies:lib
 r("if(j.jobs)await jobsIn(j.jobs);","if(j.jobs)await jobsIn(j.jobs);for(const[k,v]of Object.entries(j.settings||{}))if(k.startsWith('axistudio:')&&typeof v==='string')localStorage.setItem(k,v);if(!art){saveLibSoon=true}")
 r("lib=migrate({v:s.v,pens:s.pens","let saveLibSoon=false;lib=migrate({v:s.v,pens:s.pens")
 r("libChanged();supplies()}catch{$('supbody')","libChanged();if(saveLibSoon)return location.reload();supplies()}catch{if(!$('supdlg').open)return say('That file is not a backup from this app.','bad');$('supbody')")
+exec(open('v100.py').read())
 css="@font-face{font-family:IS;src:url(data:font/woff2;base64,"+base64.b64encode(open('font.woff2','rb').read()).decode()+") format('woff2');font-weight:400 700}\n"+open('base.css').read()+open('app.css').read()
 files=''.join(re.findall(r'<input type="file"[^>]*>',S[:k]));dl=re.findall(r'<dialog.*?</dialog>',S[:k],re.S)
 out=f'''<!doctype html>

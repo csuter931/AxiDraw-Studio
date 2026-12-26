@@ -24,6 +24,7 @@
  <div id="make" hidden>
   <div class="ihead"><h2 id="what">Position</h2><div class="ops"><button class="io" id="group" aria-label="Group" title="Group"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="9" height="9" rx="1.500"/><rect x="11" y="11" width="9" height="9" rx="1.500"/></svg></button><button class="io" id="ungroup" aria-label="Ungroup" title="Ungroup"><svg class="ic" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="7" height="7" rx="1.500"/><rect x="13.500" y="13.500" width="7" height="7" rx="1.500"/><path d="M14 10l3-3M10 14l-3 3"/></svg></button><button class="io" id="rot" aria-label="Rotate 90°" title="Rotate 90°"><svg class="ic" viewBox="0 0 24 24"><path d="M19.500 12a7.500 7.500 0 11-2.300-5.400M17.500 3v4h-4"/></svg></button><button class="io" id="del" aria-label="Delete" title="Delete"><svg class="ic" viewBox="0 0 24 24"><path d="M5 7h14M10 7V4.500h4V7M7 7l.8 12.500h8.400L17 7"/></svg></button></div></div>
   <p class="mute" id="where"></p>
+  <section id="linebox"><label class="f"><span id="linet">Pen</span><select id="linepen"></select></label></section>
   <section id="nosel"><button id="all">Select everything</button></section>
   <section id="textbox"><h2 id="texthead" hidden></h2>
     <label class="f">Words<textarea id="txt" rows="2" placeholder="Type here"></textarea></label>
@@ -46,11 +47,11 @@
     <div class="row"><button class="main" id="swsave">Save as the setting</button><button id="swphoto">Add a photo</button><button id="swcopy">Copy for Claude</button></div><div id="swpics" class="pics"></div></section>
   <section id="pagebox"><label class="f">Paper<select id="stock"></select></label>
     <div class="g2"><label class="f">Page size<select id="paper"></select></label><label class="f" id="orientbox">Direction<select id="orient"><option value="l">Landscape</option><option value="p">Portrait</option></select></label></div>
-    <button id="full">Use the whole machine area</button><p class="mute" id="size"></p></section>
+    <button id="full">Use the whole machine area</button><p class="mute" id="size"></p><label class="f">Name on the piece<select id="label"><option value="">Off</option><option value="lb">Front left</option><option value="cb">Front center</option><option value="rb">Front right</option><option value="lt">Back left</option><option value="ct">Back center</option><option value="rt">Back right</option><option value="moved" hidden>Where you dragged it</option></select></label></section>
   <section id="posbox"><div class="posrow"><div id="anc" role="radiogroup" aria-label="Measure and scale from"></div><div class="g2"><label class="f">X<input type="number" id="x" step="any"></label><label class="f">Y<input type="number" id="y" step="any"></label><label class="f">Width<input type="number" id="aw" min="0" step="any"></label><label class="f">Depth<input type="number" id="ah" min="0" step="any"></label></div></div>
     <div class="g3"><label class="f" id="scalebox">Scale, %<input type="number" id="scale" min="0" step="any"></label><label class="f" id="turnbox">Angle, °<input type="number" id="turn" step="any"></label><label class="f">From<select id="ref"><option value="bed">Rulers</option><option value="page">Page</option></select></label></div>
     <div class="g2"><button id="center">Center</button><button id="fit">Fit to page</button></div>
-    <details class="tip"><summary>Moving and turning</summary><p class="mute" id="hint"></p></details></section>
+    </section>
   <ul class="warn" id="warn"></ul>
  </div>
  <div id="plot" hidden>
