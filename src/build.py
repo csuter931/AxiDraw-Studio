@@ -109,6 +109,7 @@ exec(open('v100.py').read())
 exec(open('v110.py').read())
 exec(open('v120.py').read())
 exec(open('v130.py').read())
+exec(open('v140.py').read())
 css="@font-face{font-family:IS;src:url(data:font/woff2;base64,"+base64.b64encode(open('font.woff2','rb').read()).decode()+") format('woff2');font-weight:400 700}\n"+open('base.css').read()+open('app.css').read()
 files=''.join(re.findall(r'<input type="file"[^>]*>',S[:k]));dl=re.findall(r'<dialog.*?</dialog>',S[:k],re.S)
 out=f'''<!doctype html>

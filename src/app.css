@@ -82,6 +82,7 @@ button.quiet{background:none;box-shadow:none;color:var(--mute);font-weight:560;f
 @media(max-width:860px){.gg{grid-template-columns:1fr;overflow:auto}.gright{grid-template-rows:240px auto auto auto}#glist,.gform{overflow:visible}}
 
 /* pictures */
+#pdpals:not([hidden]),#pdpal{display:grid;gap:7px}#pdpals .quiet{justify-self:start}.prow{display:grid;grid-template-columns:18px minmax(0,1fr);gap:9px;align-items:center}.pd{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--edge),inset 0 1px 2px rgba(255,255,255,.35)}
 #photoset:not([hidden]){display:grid;gap:12px}#photobox{gap:0!important}
 canvas#pcv{touch-action:none}.look canvas,.lookbtn canvas{position:static;display:block}
 #picdlg{width:calc(100vw - 28px);max-width:1680px;height:calc(100vh - 28px);max-height:none}.pg{display:grid;grid-template-columns:236px minmax(0,1fr) 274px;gap:18px;padding:0 0 14px 18px;flex:1;min-height:0}#picdlg h3{font-size:13px;font-weight:650;margin:0}
